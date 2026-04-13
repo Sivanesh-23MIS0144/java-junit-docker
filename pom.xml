@@ -45,7 +45,6 @@
  <archive>
  <manifest>
  <mainClass>App</mainClass>
- <mainClass>com.example.App</mainClass>
  </manifest>
  </archive>
  </configuration>

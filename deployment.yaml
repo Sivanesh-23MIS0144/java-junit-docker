@@ -16,7 +16,7 @@ spec:
  spec:
  containers:
  - name: java-test-app
- image: dockerhub-username/java-test-app:latest
+ image: sivaneshparasuraman/java-test-app:latest
  imagePullPolicy: Always
  ports:
  - containerPort: 8080
